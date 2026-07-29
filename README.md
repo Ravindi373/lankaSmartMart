@@ -72,11 +72,8 @@ Open the project in Android Studio, let Gradle sync, then run on an emulator or 
 
 ## Design
 
-[View Figma Design →](#) <!-- replace with actual Figma link -->
+[View Prototype →](#) <!-- (https://www.figma.com/proto/AXwbNTTAJOWUvaS45fsnwb/Untitled?node-id=2-9&p=f&t=8L3ZC3glbSebmhIA-1&scaling=scale-down&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=1%3A7) -->
 
-## License
-
-<!-- Add a license here if applicable, e.g. MIT -->
 
 ## Author
 
